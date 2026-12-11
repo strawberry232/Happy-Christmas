@@ -1,0 +1,8 @@
+/node_modules/
+/dist/
+/exports/
+/.codex-attachments/
+/.env
+/.env.*
+!/.env.example
+*.local
